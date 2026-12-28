@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", "Trebuchet MS", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #f4f0e8;
+  --color-paper-2: #ebe4d8;
+  --color-ink: #1c2421;
+  --color-muted: #6f675c;
+  --color-line: #ddd4c6;
+  --color-card: #fffdf9;
+  --color-pine: #1f6f5b;
+  --color-pine-dark: #175646;
+  --color-pine-soft: #dceae4;
+  --color-clay: #b45309;
+  --color-rose: #be123c;
+  --color-rose-soft: #fde8ee;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #e7f0eb 0%, transparent 55%),
+    radial-gradient(900px 400px at 100% 0%, #f3e6d4 0%, transparent 50%),
+    var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
